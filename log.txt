@@ -1,0 +1,7 @@
+INFO Start systemu
+INFO Polaczenie OK
+ERROR Brak polaczenia z baza
+WARNING Niskie miejsce na dysku
+ERROR Timeout
+INFO Koniec programu
+
